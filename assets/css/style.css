@@ -1,0 +1,1546 @@
+/* ===================================================
+   GEPREK SIGMA
+   STYLE.CSS
+   BAGIAN 1
+   Global - Navbar - Hero - Search - Button
+=================================================== */
+
+/* =========================
+   GOOGLE FONT
+========================= */
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap");
+
+/* =========================
+   ROOT COLOR
+========================= */
+
+:root {
+  --primary: #dc2626;
+  --primary-dark: #b91c1c;
+  --secondary: #ef4444;
+  --warning: #facc15;
+  --light: #ffffff;
+  --dark: #222;
+  --gray: #f5f5f5;
+  --border: #ececec;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  --radius: 18px;
+}
+
+/* =========================
+   RESET
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #fafafa;
+  color: #333;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+}
+
+/* =========================
+SCROLLBAR
+========================= */
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #eee;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary);
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary-dark);
+}
+
+/* =========================
+NAVBAR
+========================= */
+
+.navbar {
+  background: linear-gradient(135deg, var(--primary), #991b1b);
+  padding: 18px 0;
+  transition: 0.3s;
+}
+
+.navbar-brand {
+  color: #fff !important;
+}
+
+.navbar-brand h5 {
+  font-weight: 700;
+}
+
+.navbar-brand small {
+  opacity: 0.85;
+}
+
+.navbar.shadow-sm {
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.12) !important;
+}
+
+/* =========================
+SEARCH BOX
+========================= */
+
+.search-box {
+  position: relative;
+
+  width: 280px;
+}
+
+.search-box input {
+  border: none;
+
+  border-radius: 50px;
+
+  padding: 12px 45px 12px 18px;
+
+  font-size: 14px;
+
+  outline: none;
+
+  transition: 0.3s;
+}
+
+.search-box input:focus {
+  box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.25);
+}
+
+.search-box i {
+  position: absolute;
+
+  right: 18px;
+
+  top: 50%;
+
+  transform: translateY(-50%);
+
+  color: #999;
+}
+
+/* =========================
+BUTTON
+========================= */
+
+.btn {
+  transition: 0.3s;
+
+  font-weight: 600;
+}
+
+.btn-danger {
+  background: var(--primary);
+  border: none;
+}
+
+.btn-danger:hover {
+  background: var(--primary-dark);
+  transform: translateY(-2px);
+}
+
+.btn-warning {
+  background: var(--warning);
+  border: none;
+  color: #111;
+}
+
+.btn-warning:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(250, 204, 21, 0.35);
+}
+
+.btn-outline-light:hover {
+  color: #111;
+}
+
+/* =========================
+BADGE CART
+========================= */
+
+#badge-cart {
+  min-width: 22px;
+  min-height: 22px;
+
+  display: none;
+
+  justify-content: center;
+  align-items: center;
+
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* =========================
+HERO
+========================= */
+
+.hero {
+  position: relative;
+
+  background: linear-gradient(135deg, var(--primary), #991b1b);
+
+  padding: 90px 0 120px;
+
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+
+  position: absolute;
+
+  width: 500px;
+  height: 500px;
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.06);
+
+  top: -180px;
+  right: -150px;
+}
+
+.hero::after {
+  content: "";
+
+  position: absolute;
+
+  width: 300px;
+  height: 300px;
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.04);
+
+  left: -120px;
+  bottom: -120px;
+}
+
+.hero .container {
+  position: relative;
+
+  z-index: 2;
+}
+
+.hero h1 {
+  font-weight: 800;
+
+  line-height: 1.2;
+}
+
+.hero p {
+  opacity: 0.95;
+}
+
+.hero-img {
+  animation: float 4s ease-in-out infinite;
+
+  filter: drop-shadow(0 30px 35px rgba(0, 0, 0, 0.25));
+}
+
+/* =========================
+HERO BUTTON
+========================= */
+
+.hero .btn {
+  padding: 14px 30px;
+
+  border-radius: 40px;
+}
+
+/* =========================
+STATISTIK
+========================= */
+
+.hero .row .col h3 {
+  font-size: 32px;
+  color: #fff;
+}
+
+.hero .row .col small {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* =========================
+SVG
+========================= */
+
+.wave-bottom {
+  position: absolute;
+
+  left: 0;
+
+  right: 0;
+
+  bottom: -5px;
+
+  line-height: 0;
+}
+
+.wave-bottom svg {
+  display: block;
+
+  width: 100%;
+}
+
+/* =========================
+ANIMATION
+========================= */
+
+@keyframes float {
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-18px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero h1,
+.hero p,
+.hero .btn,
+.hero .badge {
+  animation: fadeUp 0.8s ease;
+}
+
+/* =========================
+SECTION
+========================= */
+
+section {
+  position: relative;
+}
+
+.container {
+  max-width: 1200px;
+}
+
+/* =========================
+UTILITY
+========================= */
+
+.shadow-custom {
+  box-shadow: var(--shadow);
+}
+
+.rounded-custom {
+  border-radius: var(--radius);
+}
+
+.bg-primary-custom {
+  background: var(--primary);
+}
+
+.text-primary-custom {
+  color: var(--primary);
+}
+
+/* ===================================================
+   BAGIAN 2
+   KATEGORI - MENU CARD - HOVER - BADGE - RESPONSIVE
+=================================================== */
+
+/* =========================
+   JUDUL SECTION
+========================= */
+
+section h2 {
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 25px;
+}
+
+/* =========================
+KATEGORI
+========================= */
+
+.kategori-scroll {
+  display: flex;
+
+  flex-wrap: nowrap;
+
+  overflow-x: auto;
+
+  overflow-y: hidden;
+
+  gap: 12px;
+
+  padding: 5px 2px 12px;
+
+  -webkit-overflow-scrolling: touch;
+
+  scrollbar-width: none;
+}
+
+.kategori-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.kategori-btn {
+  flex: 0 0 auto;
+
+  flex-shrink: 0;
+
+  min-width: max-content;
+
+  padding: 10px 22px;
+
+  border-radius: 50px;
+
+  font-weight: 600;
+
+  white-space: nowrap;
+}
+
+.kategori-btn.active {
+  background: #dc2626;
+
+  color: #fff;
+
+  border-color: #dc2626;
+}
+
+/* =========================
+   MENU CARD
+========================= */
+
+.menu-card {
+  border-radius: 22px;
+
+  overflow: hidden;
+
+  background: #fff;
+
+  transition: 0.35s;
+
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.06);
+
+  border: 1px solid #f2f2f2;
+
+  position: relative;
+}
+
+.menu-card:hover {
+  transform: translateY(-10px);
+
+  box-shadow: 0 18px 40px rgba(220, 38, 38, 0.18);
+}
+
+/* =========================
+   MENU IMAGE
+========================= */
+
+.menu-img {
+  width: 100%;
+
+  height: 240px;
+
+  object-fit: cover;
+
+  transition: 0.5s;
+}
+
+.menu-card:hover .menu-img {
+  transform: scale(1.08);
+}
+
+/* =========================
+   CARD BODY
+========================= */
+
+.menu-card .card-body {
+  padding: 22px;
+}
+
+.menu-card h5 {
+  font-size: 20px;
+
+  font-weight: 700;
+
+  margin-bottom: 10px;
+
+  color: #222;
+}
+
+.menu-card p {
+  color: #777;
+
+  font-size: 14px;
+
+  line-height: 1.7;
+
+  margin-bottom: 18px;
+}
+
+/* =========================
+   HARGA
+========================= */
+
+.menu-card h5.text-danger {
+  color: var(--primary) !important;
+
+  font-size: 24px;
+}
+
+/* =========================
+   STOK
+========================= */
+
+.menu-card small {
+  color: #999;
+}
+
+/* =========================
+   BUTTON TAMBAH
+========================= */
+
+.btn-add {
+  border-radius: 50px;
+
+  padding: 10px 22px;
+
+  font-size: 14px;
+
+  transition: 0.3s;
+}
+
+.btn-add:hover {
+  transform: scale(1.05);
+}
+
+/* =========================
+   BADGE
+========================= */
+
+.menu-card .badge {
+  padding: 9px 15px;
+
+  border-radius: 30px;
+
+  font-size: 12px;
+
+  font-weight: 600;
+}
+
+.badge.bg-danger {
+  background: linear-gradient(135deg, #ef4444, #b91c1c) !important;
+}
+
+.badge.bg-secondary {
+  background: #666 !important;
+}
+
+/* =========================
+   RATING
+========================= */
+
+.menu-card .fa-star,
+.menu-card .fa-star-half-stroke {
+  font-size: 13px;
+}
+
+.menu-card span {
+  font-size: 13px;
+}
+
+/* =========================
+   CARD FOOTER EFFECT
+========================= */
+
+.menu-card::after {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+
+  bottom: 0;
+
+  width: 0;
+
+  height: 5px;
+
+  background: linear-gradient(90deg, var(--primary), var(--warning));
+
+  transition: 0.35s;
+}
+
+.menu-card:hover::after {
+  width: 100%;
+}
+
+/* =========================
+   MENU KOSONG
+========================= */
+
+#menuKosong {
+  padding: 80px 20px;
+}
+
+#menuKosong img {
+  opacity: 0.45;
+}
+
+#menuKosong h4 {
+  margin-top: 15px;
+
+  font-weight: 700;
+}
+
+/* =========================
+   SEARCH HIGHLIGHT
+========================= */
+
+.menu-item {
+  transition: 0.25s;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1200px) {
+  .menu-img {
+    height: 220px;
+  }
+}
+
+@media (max-width: 992px) {
+  .menu-img {
+    height: 210px;
+  }
+
+  .menu-card h5 {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 768px) {
+  .kategori-btn {
+    padding: 10px 20px;
+
+    font-size: 14px;
+  }
+
+  .menu-img {
+    height: 200px;
+  }
+
+  .menu-card {
+    border-radius: 18px;
+  }
+
+  .menu-card .card-body {
+    padding: 18px;
+  }
+
+  .menu-card h5 {
+    font-size: 18px;
+  }
+
+  .menu-card p {
+    font-size: 13px;
+  }
+
+  .btn-add {
+    width: 100%;
+
+    margin-top: 12px;
+  }
+
+  .menu-card .d-flex.justify-content-between {
+    flex-direction: column;
+    align-items: flex-start !important;
+  }
+}
+
+@media (max-width: 576px) {
+  .menu-img {
+    height: 180px;
+  }
+
+  .menu-card {
+    border-radius: 16px;
+  }
+
+  .menu-card h5 {
+    font-size: 17px;
+  }
+
+  .menu-card h5.text-danger {
+    font-size: 20px;
+  }
+}
+
+/* ===================================================
+   BAGIAN 3
+   OFFCANVAS - FOOTER - ANIMASI - RESPONSIVE
+===================================================*/
+
+/* =========================
+   OFFCANVAS
+========================= */
+
+.offcanvas {
+  border-top-left-radius: 25px;
+  border-bottom-left-radius: 25px;
+  border: none;
+  overflow: hidden;
+}
+
+.offcanvas-header {
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+
+  color: #fff;
+
+  padding: 25px;
+}
+
+.offcanvas-header h4 {
+  font-weight: 700;
+}
+
+.offcanvas-body {
+  background: #fafafa;
+
+  padding: 25px;
+}
+
+/* =========================
+   CART ITEM
+========================= */
+
+#cartBody {
+  max-height: 420px;
+
+  overflow-y: auto;
+
+  padding-right: 8px;
+}
+
+#cartBody::-webkit-scrollbar {
+  width: 7px;
+}
+
+#cartBody::-webkit-scrollbar-thumb {
+  background: #d5d5d5;
+
+  border-radius: 20px;
+}
+
+#cartBody .card {
+  border: none;
+
+  border-radius: 18px;
+
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.06);
+
+  transition: 0.3s;
+}
+
+#cartBody .card:hover {
+  transform: translateY(-3px);
+}
+
+#cartBody img {
+  border-radius: 15px;
+
+  object-fit: cover;
+}
+
+/* =========================
+   QTY BUTTON
+========================= */
+
+#cartBody .btn {
+  width: 34px;
+
+  height: 34px;
+
+  border-radius: 50%;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+}
+
+#cartBody .btn-outline-danger {
+  border: 2px solid var(--primary);
+}
+
+#cartBody .btn-danger {
+  background: var(--primary);
+}
+
+/* =========================
+   TOTAL
+========================= */
+
+#subtotal,
+#grandTotal {
+  color: var(--primary);
+
+  font-weight: 700;
+}
+
+#grandTotal {
+  font-size: 28px;
+}
+
+/* =========================
+   CHECKOUT BUTTON
+========================= */
+
+#checkoutBtn {
+  border-radius: 50px;
+
+  font-size: 17px;
+
+  font-weight: 600;
+
+  padding: 15px;
+
+  transition: 0.3s;
+}
+
+#checkoutBtn:hover {
+  transform: translateY(-2px);
+
+  box-shadow: 0 12px 25px rgba(220, 38, 38, 0.35);
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+  background: #181818 !important;
+
+  color: #fff;
+}
+
+footer h4,
+footer h5 {
+  font-weight: 700;
+
+  margin-bottom: 18px;
+}
+
+footer p,
+footer li {
+  color: #d0d0d0;
+
+  line-height: 1.8;
+}
+
+footer ul {
+  padding-left: 0;
+}
+
+footer li {
+  list-style: none;
+
+  margin-bottom: 10px;
+}
+
+footer i {
+  color: var(--warning);
+
+  margin-right: 8px;
+}
+
+footer hr {
+  border-color: #444;
+}
+
+/* =========================
+   HOVER ICON
+========================= */
+
+footer li:hover {
+  color: #fff;
+
+  transition: 0.25s;
+}
+
+/* =========================
+   LOADING
+========================= */
+
+.loading {
+  position: fixed;
+
+  inset: 0;
+
+  background: rgba(255, 255, 255, 0.95);
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  z-index: 99999;
+}
+
+.loading::after {
+  content: "";
+
+  width: 60px;
+
+  height: 60px;
+
+  border: 6px solid #eee;
+
+  border-top-color: var(--primary);
+
+  border-radius: 50%;
+
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* =========================
+   TOAST
+========================= */
+
+.toast-custom {
+  position: fixed;
+
+  right: 25px;
+
+  bottom: 25px;
+
+  background: #fff;
+
+  border-left: 5px solid var(--primary);
+
+  padding: 18px 22px;
+
+  border-radius: 15px;
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+
+  z-index: 9999;
+
+  animation: slideUp 0.35s ease;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+
+    transform: translateY(40px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translateY(0);
+  }
+}
+
+/* =========================
+   RIPPLE BUTTON
+========================= */
+
+.btn {
+  position: relative;
+
+  overflow: hidden;
+}
+
+.btn::after {
+  content: "";
+
+  position: absolute;
+
+  width: 0;
+
+  height: 0;
+
+  background: rgba(255, 255, 255, 0.35);
+
+  border-radius: 50%;
+
+  transform: translate(-50%, -50%);
+
+  transition: 0.5s;
+}
+
+.btn:active::after {
+  width: 300px;
+
+  height: 300px;
+}
+
+/* =========================
+   FADE
+========================= */
+
+.fade-up {
+  animation: fadeUp 0.6s ease;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 992px) {
+  .search-box {
+    width: 220px;
+  }
+
+  .hero {
+    padding: 70px 0 100px;
+  }
+
+  .hero h1 {
+    font-size: 42px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  .hero-img {
+    max-height: 320px;
+
+    margin-top: 35px;
+  }
+
+  .offcanvas {
+    width: 380px !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 14px 0;
+  }
+
+  .search-box {
+    display: none;
+  }
+
+  .hero {
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .hero p {
+    font-size: 15px;
+  }
+
+  .hero .btn {
+    width: 100%;
+
+    margin-bottom: 12px;
+  }
+
+  .hero .row.mt-5 {
+    margin-top: 30px !important;
+  }
+
+  .offcanvas {
+    width: 100% !important;
+
+    border-radius: 0;
+  }
+
+  footer {
+    text-align: center;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero {
+    padding: 55px 0 90px;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .hero p {
+    font-size: 14px;
+  }
+
+  .navbar-brand img {
+    width: 45px;
+  }
+
+  .navbar-brand h5 {
+    font-size: 18px;
+  }
+
+  #checkoutBtn {
+    font-size: 15px;
+  }
+
+  #grandTotal {
+    font-size: 24px;
+  }
+
+  footer {
+    padding: 45px 0;
+  }
+}
+
+/* =========================
+   TRANSITION GLOBAL
+========================= */
+
+.card,
+.btn,
+img,
+.nav-link,
+.kategori-btn {
+  transition: 0.3s ease;
+}
+
+/*=========================
+SIDEBAR ADMIN
+==========================*/
+
+.sidebar {
+  position: fixed;
+
+  top: 0;
+
+  left: 0;
+
+  width: 260px;
+
+  height: 100vh;
+
+  background: linear-gradient(180deg, #dc3545, #8b0000);
+
+  overflow: auto;
+
+  z-index: 999;
+
+  box-shadow: 5px 0 20px rgba(0, 0, 0, 0.15);
+}
+
+.sidebar .nav-link {
+  color: white;
+
+  padding: 15px 25px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  font-weight: 500;
+
+  transition: 0.3s;
+}
+
+.sidebar .nav-link:hover {
+  background: rgba(255, 255, 255, 0.15);
+
+  padding-left: 30px;
+}
+
+.sidebar .nav-link.active {
+  background: white;
+
+  color: #dc3545;
+
+  font-weight: bold;
+
+  border-radius: 30px 0 0 30px;
+
+  margin-left: 15px;
+}
+
+.sidebar .nav-link i {
+  width: 20px;
+
+  text-align: center;
+}
+
+@media (max-width: 992px) {
+  .sidebar {
+    position: relative;
+
+    width: 100%;
+
+    height: auto;
+  }
+}
+
+/* =========================
+   BADGE CART ANIMATION
+========================= */
+
+.badge-pop {
+  animation: badgePop 0.35s ease;
+}
+
+@keyframes badgePop {
+  0% {
+    transform: translate(-50%, -50%) scale(1);
+  }
+
+  50% {
+    transform: translate(-50%, -50%) scale(1.4);
+  }
+
+  100% {
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
+.btn-cart {
+  overflow: visible !important;
+}
+
+/* Sidebar */
+
+.sidebar {
+  position: fixed;
+  left: -270px;
+  top: 0;
+  width: 260px;
+  height: 100vh;
+
+  background: #d32f2f;
+
+  transition: 0.35s;
+
+  z-index: 999;
+
+  overflow-y: auto;
+
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.25);
+}
+
+.sidebar.show {
+  left: 0;
+}
+
+/* Overlay */
+
+.sidebar-overlay {
+  position: fixed;
+
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.45);
+
+  opacity: 0;
+
+  visibility: hidden;
+
+  transition: 0.3s;
+
+  z-index: 998;
+}
+
+.sidebar-overlay.show {
+  opacity: 1;
+
+  visibility: visible;
+}
+
+.main-content {
+  margin-left: 0;
+  transition: 0.3s;
+}
+
+/* Topbar */
+
+.topbar {
+  height: 70px;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  padding: 0 25px;
+
+  background: #fff;
+
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Tombol Hamburger */
+
+.menu-toggle {
+  width: 45px;
+
+  height: 45px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: #d32f2f;
+
+  color: #fff;
+
+  font-size: 20px;
+
+  transition: 0.3s;
+}
+
+.menu-toggle:hover {
+  transform: scale(1.05);
+
+  background: #b71c1c;
+}
+
+/* Menu */
+
+.sidebar .nav-link {
+  color: #fff;
+
+  padding: 14px 20px;
+
+  margin: 5px 15px;
+
+  border-radius: 12px;
+
+  transition: 0.3s;
+}
+
+.sidebar .nav-link i {
+  width: 25px;
+}
+
+.sidebar .nav-link:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.sidebar .nav-link.active {
+  background: #fff;
+
+  color: #d32f2f;
+
+  font-weight: 600;
+}
+
+.card {
+  border-radius: 18px;
+}
+
+.table tbody tr {
+  transition: 0.2s;
+}
+
+.table tbody tr:hover {
+  background: #fff4f4;
+
+  transform: scale(1.005);
+}
+
+.table th {
+  font-weight: 600;
+}
+
+.badge {
+  font-size: 13px;
+}
+
+.logo-navbar {
+  width: 100px;
+}
+
+@media (max-width: 768px) {
+  .logo-navbar {
+    width: 65px;
+  }
+}
+
+.hero-title {
+  font-size: 3.5rem;
+}
+
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2.2rem;
+  }
+}
+
+.hero-img {
+  max-height: 420px;
+
+  width: 100%;
+
+  object-fit: contain;
+}
+
+@media (max-width: 768px) {
+  .hero-img {
+    max-height: 250px;
+
+    margin-top: 30px;
+  }
+}
+
+.menu-card {
+  border-radius: 20px;
+
+  overflow: hidden;
+
+  transition: 0.3s;
+}
+
+.menu-img {
+  height: 220px;
+
+  object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .menu-img {
+    height: 180px;
+  }
+}
+
+.kategori-scroll {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  overflow-y: hidden;
+  gap: 12px;
+  padding-bottom: 10px;
+
+  -webkit-overflow-scrolling: touch;
+
+  scrollbar-width: none;
+}
+
+.kategori-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.kategori-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+/* ===========================
+RESPONSIVE MOBILE
+===========================*/
+
+@media (max-width: 992px) {
+  .hero {
+    text-align: center;
+    padding: 70px 0;
+  }
+
+  .hero-img {
+    max-height: 250px;
+    margin-top: 20px;
+  }
+
+  .offcanvas {
+    width: 100% !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  .hero-title {
+    font-size: 2.2rem;
+  }
+
+  .hero .lead {
+    font-size: 0.95rem;
+  }
+
+  .btn-lg {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .menu-img {
+    height: 180px;
+  }
+
+  .card-body {
+    padding: 1rem;
+  }
+
+  footer {
+    text-align: center;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-title {
+    font-size: 1.9rem;
+  }
+
+  .hero {
+    padding: 50px 0;
+  }
+
+  body {
+    font-size: 15px;
+  }
+}

@@ -1,0 +1,8 @@
+/vendor/
+
+.vscode/settings.json
+
+*.log
+
+.DS_Store
+Thumbs.db
